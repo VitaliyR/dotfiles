@@ -113,5 +113,5 @@ mas "CleanMyKeyboard", id: 6468120888
 mas "Numbers", id: 361304891
 mas "Keynote", id: 361285480
 mas "Pages", id: 361309726
-mas "Mona Classic", id: 1659154653
+mas "Mona 27 for Mastodon", id: 6755672518
 mas "WhatsApp Messenger", id: 310633997
